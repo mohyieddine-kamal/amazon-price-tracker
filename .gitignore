@@ -1,6 +1,7 @@
 venv/
 __pycache__/
 *.pyc
-prices.dbcron.log
+prices.db
 cron.log
 .env
+products.json
